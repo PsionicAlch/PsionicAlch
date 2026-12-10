@@ -58,7 +58,7 @@ A collection of reusable data structures and utilities for Go. Queues, ring buff
 
 Essentially, a growing collection of things I found myself wanting to use more than once. Comes with tests, because apparently I do have some self-control.
 
-### [BRand Domains](https://github.com/PsionicAlch/brand-domains)
+### [Brand Domains](https://github.com/PsionicAlch/brand-domains)
 
 Laravel · SvelteKit · OpenAI API
 
